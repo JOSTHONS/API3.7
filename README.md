@@ -61,7 +61,7 @@ Este endpoint recibe datos en formato JSON para crear y guardar un nuevo estudia
   ```
 
 **Demostración en Postman:**
-![Demostración POST](images/post_screenshot.png)
+![Demostración POST](Captura%201%20postman.png)
 *(Aquí se muestra cómo ingresamos el JSON y la API responde con un `201 Created` y el mensaje de éxito).*
 
 ---
@@ -72,7 +72,7 @@ Este endpoint extrae la información de la base de datos y la devuelve en forma 
 - **No requiere enviar ningún cuerpo o dato adicional.**
 
 **Demostración en Postman:**
-![Demostración GET](images/get_screenshot.png)
+![Demostración GET](captura%202%20postman%20.png)
 *(Aquí se muestra cómo la API devuelve un código `200 OK` junto con la lista completa de todos los alumnos registrados).*
 
 ---
